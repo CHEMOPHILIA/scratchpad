@@ -44,4 +44,13 @@ The point is to **leave traces, not ship polished products**. Each note makes on
 - [Keep the last-known-good backup](notes/2026-11-30-last-good-backup.md)
 - [Treat automated alerts as candidates](notes/2026-11-30-alerts-are-candidates.md)
 
+### Project sketches (specific examples)
+- [Personal multi-app operating layer](cases/2026-11-30-life-os-integration.md)
+- [Reviewing an agent's mistakes](cases/2026-11-30-dreaming-loop.md)
+- [Synthetic session graph retrieval experiment](cases/2026-11-30-session-graph-experiment.md)
+- [Private finance reconciliation](cases/2026-11-30-private-finance-reconciliation.md)
+- [Resumable local media factory](cases/2026-11-30-local-media-factory.md)
+- [Reviewable cue sheets from recurring documents](cases/2026-11-30-weekly-document-cuesheets.md)
+- [An information radar with a HOLD state](cases/2026-11-30-pioneer-radar.md)
+
 These are dated snapshots of thinking. Some describe tested internal mechanisms; others describe narrow abstractions or open questions. Each note identifies its own limits.
