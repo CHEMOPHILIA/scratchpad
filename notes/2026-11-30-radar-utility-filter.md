@@ -1,12 +1,14 @@
-# 정보를 발견하는 것과 사용자에게 알릴 가치는 다르다
+# A newly found item is not necessarily worth notifying about
 
-2026-11-30 · Draft
+2026-11-30 · **Draft**
 
-**논지.** 새로운 사실이라는 이유만으로 알림을 보내면 관심을 빼앗는다. 기존에 아는 내용과의 차이, 실제 선택에 영향을 주는지, 검증 비용이 얼마인지 분리해야 한다.
+A monitor can discover many items while offering little value. Before sending a notification, distinguish novelty, source verification, and whether the information can change a decision.
 
 ```python
 def notify(is_new, evidence_ok, changes_decision):
     return bool(is_new and evidence_ok and changes_decision)
 ```
 
-관련 구현: 기술 관측·정보 감시 예약에 신규성, 유효성, 효용 필터와 사후 교정 기준을 적용했다. **한계:** 이 함수는 가치판단의 아주 작은 구조만 보여준다. 실사용에서 알림 품질이 개선됐는지는 별도 관측이 필요하다.
+**Implemented idea:** Novelty and utility filters, with correction and review criteria, were incorporated into recurring information-discovery workflows.
+
+**Limit:** This is a compact decision sketch, not a measured improvement in real-world notification quality.
