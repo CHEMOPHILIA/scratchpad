@@ -1,8 +1,8 @@
-# 원본 문서를 구조화하되 결과를 확정하지 않기
+# Generate structured documents without pretending they are final
 
-2026-11-30 · Draft
+2026-11-30 · **Draft**
 
-**논지.** 여러 구간으로 나뉜 문서에서 항목을 추출해 편집용 문서·확인용 문서·근거 데이터를 만들 수 있다. 추출 가능한 것과 원본 대조가 필요한 것을 구분하는 편이 오류를 줄인다.
+A document with repeated sections can be parsed into editable output, a review PDF, and structured evidence. The crucial distinction is between extracting fields and validating them against the original.
 
 ```python
 def normalize_section(name, items):
@@ -13,4 +13,6 @@ def normalize_section(name, items):
     }
 ```
 
-관련 구현: 원본 문서 수집·구간 추출·복수 산출물 생성·원본 변경 감지 기능을 별도 자동화로 제작했다. **한계:** 문서의 특수 레이아웃, 최신 수정, 실제 현장 사용 적합성은 수동 검수가 필요하다. 제3자의 원본 문서·자료·장비 설정은 여기에 포함하지 않는다.
+**Implemented idea:** A separate document-to-cue-sheet project with source detection, section extraction, multiple output formats, and source-change detection.
+
+**Limit:** Complex layouts, late source revisions, and real-world operational use still require review. No third-party source documents or live equipment instructions are published here.
