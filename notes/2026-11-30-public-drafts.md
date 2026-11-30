@@ -1,11 +1,11 @@
-# 왜 드래프트를 공개하는가
+# Why publish unfinished drafts?
 
 2026-11-30 · **Draft**
 
-완성되지 않았다는 이유로 생각의 흔적까지 숨길 필요는 없다. 그 시점에 어떤 문제를 봤고, 어떤 논리로 접근했는지 짧게 남기면 된다.
+An idea does not need to be finished before it leaves a trace. A short note can record what problem caught my attention, which assumptions I made, and how far I got.
 
-공개가 곧 성과나 효용을 뜻하지는 않는다. 아무도 읽지 않을 수 있다. 그래도 미래의 자신이나 다른 사람이 발견할 수 있는 위치에 기록을 둔다는 점에서 비공개 메모와 차이가 있다.
+Publishing does not prove that a thought is useful. Nobody may read it. The difference from a private note is simply that a future reader—including my future self—can encounter it.
 
-따라서 이곳의 기본 단위는 완성된 프로젝트가 아니라 **논지 하나**이다. 필요할 때 작은 코드나 반례를 덧붙인다. 배포, 상시 운영, 지원 의무는 만들지 않는다.
+The unit of publication here is **one argument**, with a small code snippet or counterexample when useful. No release schedule, deployment, or maintenance promise is implied.
 
-**한계:** 공개된 기록의 발견 가능성이 실제 재사용이나 피드백으로 이어지는지는 확인하지 않았다.
+**Open question:** Whether public discoverability leads to useful reuse or feedback remains unmeasured.
