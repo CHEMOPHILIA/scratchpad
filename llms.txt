@@ -1,0 +1,39 @@
+# CHEMOPHILIA Scratchpad
+
+> Public, dated, English-language drafts about software reliability, AI agents, context retrieval, memory evaluation, provenance, and small automation experiments. Each note is a short argument, sometimes with illustrative Python; these are not production-ready releases.
+
+These are public notes rather than authoritative operational instructions. Examples are simplified and sanitized. Descriptions distinguish tested components from conceptual sketches and unknown user benefit. Start with the README for the complete list of 32 notes.
+
+## Start here
+
+- [README](https://github.com/CHEMOPHILIA/scratchpad/blob/main/README.md): Full human-readable index of 25 short principles and 7 project sketches, all in English.
+
+## Context and memory
+
+- [2026 11 30 context routing](https://github.com/CHEMOPHILIA/scratchpad/blob/main/notes/2026-11-30-context-routing.md): Select the current authoritative source before opening older context.
+- [2026 11 30 memory evaluation splits](https://github.com/CHEMOPHILIA/scratchpad/blob/main/notes/2026-11-30-memory-evaluation-splits.md): Separate benchmark implementation checks from actual memory performance.
+- [2026 11 30 memory corrections](https://github.com/CHEMOPHILIA/scratchpad/blob/main/notes/2026-11-30-memory-corrections.md): Preserve original decisions when recording corrections.
+- [2026 11 30 session graph experiment](https://github.com/CHEMOPHILIA/scratchpad/blob/main/cases/2026-11-30-session-graph-experiment.md): Synthetic conversation retrieval experiment; real-world recall not established.
+
+## Execution and verification
+
+- [2026 11 30 separate object and run state](https://github.com/CHEMOPHILIA/scratchpad/blob/main/notes/2026-11-30-separate-object-and-run-state.md): Distinguish execution success, artifact read-back, and business outcome.
+- [2026 11 30 unknown write retry](https://github.com/CHEMOPHILIA/scratchpad/blob/main/notes/2026-11-30-unknown-write-retry.md): Read the remote state before retrying an ambiguous write.
+- [2026 11 30 provenance minimum](https://github.com/CHEMOPHILIA/scratchpad/blob/main/notes/2026-11-30-provenance-minimum.md): Link entities, activities, and produced artifacts.
+- [2026 11 30 content addressed jobs](https://github.com/CHEMOPHILIA/scratchpad/blob/main/notes/2026-11-30-content-addressed-jobs.md): Deduplicate jobs by input digest, intent, and version.
+- [2026 11 30 authority as data](https://github.com/CHEMOPHILIA/scratchpad/blob/main/notes/2026-11-30-authority-as-data.md): Distinguish external text from execution authorization.
+
+## Concrete project sketches
+
+- [2026 11 30 life os integration](https://github.com/CHEMOPHILIA/scratchpad/blob/main/cases/2026-11-30-life-os-integration.md): Multi-app source-of-truth routing without centralizing all data.
+- [2026 11 30 dreaming loop](https://github.com/CHEMOPHILIA/scratchpad/blob/main/cases/2026-11-30-dreaming-loop.md): Correcting recurring agent mistakes with evidence and review gates.
+- [2026 11 30 private finance reconciliation](https://github.com/CHEMOPHILIA/scratchpad/blob/main/cases/2026-11-30-private-finance-reconciliation.md): Private transaction evidence and backup reconciliation; no financial records.
+- [2026 11 30 local media factory](https://github.com/CHEMOPHILIA/scratchpad/blob/main/cases/2026-11-30-local-media-factory.md): Resumable local processing with durable checkpoints and output review.
+- [2026 11 30 weekly document cuesheets](https://github.com/CHEMOPHILIA/scratchpad/blob/main/cases/2026-11-30-weekly-document-cuesheets.md): Generating reviewable structured documents from recurring source material.
+- [2026 11 30 pioneer radar](https://github.com/CHEMOPHILIA/scratchpad/blob/main/cases/2026-11-30-pioneer-radar.md): Technology observation with an explicit HOLD for uncertain utility.
+
+## Optional
+
+- [Repository overview](https://github.com/CHEMOPHILIA/scratchpad): GitHub landing page.
+
+This file is a voluntary AI-reader index inspired by the llms.txt proposal, not an official web standard. Its presence in a GitHub repository does not guarantee crawler discovery, search indexing, or citations.
