@@ -1,18 +1,47 @@
 # Scratchpad
 
-완성품보다 흔적을 남기는 공개 낙서장이다.
+A public notebook of unfinished ideas, small experiments, and implementation lessons.
 
-문제를 보고 떠올린 논지, 작은 실험, 짧은 코드를 날짜와 함께 기록한다. 게시 주기나 후속 개발을 약속하지 않는다. 틀리거나 미완성인 기록도 그 시점의 초안으로 남길 수 있다.
+The point is to **leave traces, not ship polished products**. Each note makes one argument and may include a tiny code example. There is no publishing schedule, maintenance commitment, or promise of production readiness.
 
-- **Draft**: 생각 또는 시도 단계
-- **Checked**: 명시한 범위에서만 확인함
-- **Superseded**: 이후 생각이나 실험으로 수정됨
-
-모든 글에 코드를 넣을 필요는 없다. 코드가 필요하다면 핵심만 남긴다. 비공개 원본, 개인·타인 정보, 인증정보는 올리지 않는다.
+**Language:** English by default, for discoverability.  
+**Status:** Draft unless explicitly stated otherwise.  
+**Code:** Short illustrative sketches distilled from larger private implementations, **not** copies of the production code.  
+**Privacy:** No private datasets, credentials, personal records, third-party documents, or internal service configurations are published here.
 
 ## Notes
 
-- [2026-11-30 · 왜 드래프트를 공개하는가](notes/2026-11-30-public-drafts.md)
-- [2026-11-30 · 저장, 검증, 효용은 다르다](notes/2026-11-30-saved-verified-useful.md)
+### Why this exists
+- [Why publish unfinished drafts?](notes/2026-11-30-public-drafts.md)
 
-> 이 저장소의 글과 코드는 실험적인 메모이다. 완성·유지보수·실사용 적합성을 보증하지 않는다.
+### Context, memory, and discovery
+- [Retrieve the relevant source of truth](notes/2026-11-30-context-routing.md)
+- [Testing a memory benchmark is not testing memory](notes/2026-11-30-memory-evaluation-splits.md)
+- [Correct a memory without rewriting the past](notes/2026-11-30-memory-corrections.md)
+- [A knowledge graph is not usable memory](notes/2026-11-30-graph-is-not-memory.md)
+- [A new discovery is not always notification-worthy](notes/2026-11-30-radar-utility-filter.md)
+
+### Execution, evidence, and control
+- [Saved, verified, and useful are different claims](notes/2026-11-30-saved-verified-useful.md)
+- [A completed run is not a completed task](notes/2026-11-30-separate-object-and-run-state.md)
+- [Read before retrying an uncertain write](notes/2026-11-30-unknown-write-retry.md)
+- [Provenance is more than a link](notes/2026-11-30-provenance-minimum.md)
+- [Identify jobs by input, goal, and version](notes/2026-11-30-content-addressed-jobs.md)
+- [Structural checks are not human approval](notes/2026-11-30-review-gate.md)
+- [A state machine is more than labels](notes/2026-11-30-explicit-state-transitions.md)
+- [Test invalid inputs too](notes/2026-11-30-negative-tests.md)
+- [Reading an instruction does not grant authority](notes/2026-11-30-authority-as-data.md)
+- [Reuse standards without claiming full conformance](notes/2026-11-30-versioned-standards.md)
+- [Rules need scope and conflict resolution](notes/2026-11-30-rule-priority-model.md)
+
+### Pipelines, resilience, and observations
+- [Resumable long audio processing](notes/2026-11-30-resumable-audio.md)
+- [Structured document generation with review gates](notes/2026-11-30-document-to-cuesheet.md)
+- [Reconciliation needs source identities](notes/2026-11-30-reconciliation.md)
+- [Deduplicate watchdog alerts](notes/2026-11-30-watchdog-de-dup.md)
+- [Preserve durable checkpoints](notes/2026-11-30-durable-checkpoints.md)
+- [Separate event time from observation time](notes/2026-11-30-event-key-observation.md)
+- [Keep the last-known-good backup](notes/2026-11-30-last-good-backup.md)
+- [Treat automated alerts as candidates](notes/2026-11-30-alerts-are-candidates.md)
+
+These are dated snapshots of thinking. Some describe tested internal mechanisms; others describe narrow abstractions or open questions. Each note identifies its own limits.
