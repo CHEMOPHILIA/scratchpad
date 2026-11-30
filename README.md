@@ -4,6 +4,8 @@ A public notebook of unfinished ideas, small experiments, and implementation les
 
 The point is to **leave traces, not ship polished products**. Each note makes one argument and may include a tiny code example. There is no publishing schedule, maintenance commitment, or promise of production readiness.
 
+**Find topics:** AI agents, memory, long-context retrieval, provenance, workflow reliability, state machines, idempotency, checkpoints, media processing, data reconciliation.  
+**AI reader guide:** [llms.txt](llms.txt) (optional, proposal-based index; not a search-ranking guarantee).  
 **Language:** English by default, for discoverability.  
 **Status:** Draft unless explicitly stated otherwise.  
 **Code:** Short illustrative sketches distilled from larger private implementations, **not** copies of the production code.  
